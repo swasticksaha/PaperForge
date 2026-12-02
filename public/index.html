@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controller Question Paper Generator</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 520px; margin: 40px auto; padding: 0 16px; }
+    label { display: block; margin-top: 14px; font-weight: 600; }
+    input, button { width: 100%; padding: 8px; margin-top: 6px; box-sizing: border-box; }
+    button { margin-top: 20px; background: #111; color: #fff; border: none; cursor: pointer; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h2>Question Paper Generator (v1)</h2>
+  <form action="/api/generate" method="POST" enctype="multipart/form-data">
+    <label>Subject Name</label>
+    <input type="text" name="subjectName" placeholder="e.g., Operating Systems" required />
+
+    <label>Total Paper Marks</label>
+    <input type="number" name="totalMarks" value="10" min="1" required />
+
+    <label>Marks Per Question</label>
+    <input type="number" name="marksPerQuestion" value="1" min="1" required />
+
+    <label>Upload Teacher PDFs (Select multiple)</label>
+    <input type="file" name="pdfs" accept="application/pdf" multiple required />
+
+    <button type="submit">Generate & Download .TXT Paper</button>
+  </form>
+</body>
+</html>

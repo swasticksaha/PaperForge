@@ -1,0 +1,27 @@
+============================================================
+SUBJECT: OPERATING SYSTEMS 
+FULL MARKS: 10   |   EACH QUESTION CARRIES: 1 MARK(S)
+DATE: 30/11/2026
+============================================================
+Instructions: Answer all the questions below.
+
+
+1. What is the primary role of the Translation Lookaside Buffer (TLB)?
+
+2. What is a zombie process in UNIX-like systems? Page 1 -- 1 of 1 --
+
+3. What is demand paging in modern operating systems?
+
+4. Explain the concept of Belady’s Anomaly in page replacement.
+
+5. Define thrashing in virtual memory management.
+
+6. What is the Banker’s Algorithm used for?
+
+7. What is a critical section in concurrent process execution?
+
+8. State the role of the bootstrap loader during system startup. Page 1 -- 1 of 1 --
+
+9. Differentiate between preemptive and non-preemptive CPU scheduling. Page 1 -- 1 of 1 --
+
+10. What is the difference between a process and a thread? Page 1 -- 1 of 1 --
